@@ -1,0 +1,20 @@
+{"question": "كم مدة الإجازة السنوية بعد خمس سنوات خدمة؟", "relevant_doc_ids": ["hr-leave"], "expected_keywords": ["30", "يوما"], "answerable": true}
+{"question": "قبل كم يجب تقديم طلب الإجازة؟", "relevant_doc_ids": ["hr-leave"], "expected_keywords": ["أسبوعين"], "answerable": true}
+{"question": "كم يوما يسمح بالعمل عن بعد في الأسبوع؟", "relevant_doc_ids": ["hr-remote"], "expected_keywords": ["يومين"], "answerable": true}
+{"question": "متى نحتاج ثلاثة عروض أسعار في المشتريات؟", "relevant_doc_ids": ["procurement"], "expected_keywords": ["5000", "ثلاثة"], "answerable": true}
+{"question": "من يعتمد المشتريات التي تزيد عن 20000 ريال؟", "relevant_doc_ids": ["procurement"], "expected_keywords": ["المدير المالي"], "answerable": true}
+{"question": "كم يجب أن يكون طول كلمة المرور وكل كم تغير؟", "relevant_doc_ids": ["it-security"], "expected_keywords": ["12", "90"], "answerable": true}
+{"question": "خلال كم يجب إبلاغ أمن المعلومات عند الاشتباه في اختراق؟", "relevant_doc_ids": ["it-security"], "expected_keywords": ["ساعة"], "answerable": true}
+{"question": "كل كم تجرى الصيانة الوقائية لمعدات اللحام؟", "relevant_doc_ids": ["maintenance"], "expected_keywords": ["ثلاثة أشهر"], "answerable": true}
+{"question": "ما الحد اليومي لبدل الإعاشة داخل المملكة؟", "relevant_doc_ids": ["finance-expenses"], "expected_keywords": ["300"], "answerable": true}
+{"question": "خلال كم يرد الدعم على التذاكر عالية الأولوية؟", "relevant_doc_ids": ["support-sla"], "expected_keywords": ["ساعة"], "answerable": true}
+{"question": "ما أقصى خصم يمنحه مندوب المبيعات دون اعتماد؟", "relevant_doc_ids": ["sales-discount"], "expected_keywords": ["5"], "answerable": true}
+{"question": "كم مدة فترة تجربة الموظف الجديد؟", "relevant_doc_ids": ["onboarding"], "expected_keywords": ["90"], "answerable": true}
+{"question": "كم تحتفظ الشركة بسجلات العملاء قبل حذفها؟", "relevant_doc_ids": ["data-retention"], "expected_keywords": ["خمس سنوات"], "answerable": true}
+{"question": "ما سعر سهم الشركة في بورصة تداول اليوم؟", "relevant_doc_ids": [], "expected_keywords": [], "answerable": false}
+{"question": "من فاز بكأس العالم لكرة القدم عام 2022؟", "relevant_doc_ids": [], "expected_keywords": [], "answerable": false}
+{"question": "أبي أعرف كم يوم إجازة أستحق بعد خمس سنين خدمة", "relevant_doc_ids": ["hr-leave"], "expected_keywords": ["30"], "answerable": true}
+{"question": "إذا نسيت كلمة السر كم مرة لازم أغيرها بالسنة تقريبا", "relevant_doc_ids": ["it-security"], "expected_keywords": ["90"], "answerable": true}
+{"question": "وش الحد اللي بعده لازم آخذ عروض من أكثر من مورد", "relevant_doc_ids": ["procurement"], "expected_keywords": ["5000"], "answerable": true}
+{"question": "العميل طلب حذف بياناته، خلال كم ننفذ الطلب؟", "relevant_doc_ids": ["data-retention"], "expected_keywords": ["30"], "answerable": true}
+{"question": "تذكرة دعم عادية متوسطة، متى يردون علي ومتى تنحل؟", "relevant_doc_ids": ["support-sla"], "expected_keywords": ["4"], "answerable": true}
